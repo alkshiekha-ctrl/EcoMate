@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoMate - Which Bin?</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="search-screen">
+  <header class="eco-logo">EcoMate</header>
+  <main>
+    <h1>Which Bin?</h1>
+    <p class="intro">Search for an item to find the right bin.</p>
+    <form id="binSearchForm" class="bin-search-form" action="bin_result.html" method="get">
+      <label for="itemName">Item name</label>
+      <input id="itemName" name="item" type="search" placeholder="e.g. pizza box, banana peel" autocomplete="off" required maxlength="100">
+      <button type="submit" class="primary-action">Search item</button>
+    </form>
+    <section class="popular-searches" aria-labelledby="popularTitle">
+      <h2 id="popularTitle">Popular searches</h2>
+      <div class="quick-searches">
+        <button type="button" data-search-item="Plastic bottle">Plastic bottle</button>
+        <button type="button" data-search-item="Food scraps">Food scraps</button>
+        <button type="button" data-search-item="Cardboard">Cardboard</button>
+        <button type="button" data-search-item="Glass jar">Glass jar</button>
+      </div>
+    </section>
+  </main>
+
+  
+    <nav>
+        <a href="/home">Home</a>
+        <a href="search.html" aria-current="page">Search</a>
+        <a href="food_tracker.html">Food</a>
+        <a aria-disabled="true">Ranks</a>
+        <a aria-disabled="true">Profile</a>
+    </nav>
+
+  <script src="bin-search.js"></script>
+</body>
+</html>

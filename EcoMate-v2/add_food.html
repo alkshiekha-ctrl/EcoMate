@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoMate - Add Food Item</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>EcoMate</h2>
+
+    <h1>Add food item</h1>
+    <p>Keep track of what you have at home.</p>
+
+    <form id="foodForm">
+
+        <label for="foodName">Food name</label>
+        <input type="text" id="foodName" placeholder="e.g. Milk" required>
+
+        <label for="category">Category</label>
+        <select id="category" required>
+            <option value="">Select category</option>
+            <option>Fruit & Vegetables</option>
+            <option>Dairy</option>
+            <option>Meat & Fish</option>
+            <option>Bakery</option>
+            <option>Other</option>
+        </select>
+
+        <label for="quantity">Quantity</label>
+        <input type="number" id="quantity" min="1" value="1" required>
+
+        <label for="expiryDate">Expiry date</label>
+        <input type="date" id="expiryDate" required>
+
+        <label class="reminder">
+            <input type="checkbox" id="reminder" checked>
+            Remind me before it expires
+        </label>
+
+        <button type="submit">Save food item</button>
+        <button type="button" onclick="window.location.href='food_tracker.html'">
+            Cancel
+        </button>
+
+    </form>
+
+    <nav>
+        <a href="/home">Home</a>
+        <a href="/search.html">Search</a>
+        <a href="food_tracker.html">Food</a>
+        <a href="#">Ranks</a>
+        <a href="#">Profile</a>
+    </nav>
+
+<script src="script.js"></script>
+
+</body>
+</html>

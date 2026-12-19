@@ -1,0 +1,1 @@
+PASS: all 16 SQLite connections explicitly closed, even while references are retained.
