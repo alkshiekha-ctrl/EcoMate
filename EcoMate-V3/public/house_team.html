@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoMate - House Team</title>
+    <link rel="stylesheet" href="css/food.css">
+    <style>
+        input { width: 100%; padding: 10px; margin: 6px 0 10px; box-sizing: border-box; font-size: 15px; }
+        .small-button { background: #333333; color: white; border: none; padding: 10px 14px; border-radius: 8px; cursor: pointer; }
+        .member { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid #dddddd; }
+        #teamMessage { color: #c62828; }
+        summary { cursor: pointer; font-weight: bold; }
+        #leaveTeam { margin-top: 20px; }
+        nav a:nth-child(3) { color: #888888; font-weight: normal; }
+    </style>
+</head>
+<body>
+
+    <h2>EcoMate</h2>
+
+    <h1>Your house team</h1>
+    <p>Work together to earn points.</p>
+
+    <p id="teamMessage" role="status"></p>
+
+    <section id="inTeam" hidden>
+        <h3 id="teamName"></h3>
+        <p id="teamTotal"></p>
+
+        <details>
+            <summary>Invite with team code</summary>
+            <p>Share this code with your housemates: <b id="teamCode"></b></p>
+        </details>
+
+        <h3>Team members</h3>
+        <section id="memberList"></section>
+
+        <button type="button" class="small-button" id="leaveTeam">Leave team</button>
+    </section>
+
+    <section id="noTeam" hidden>
+        <p>You're not in a team yet.</p>
+
+        <h3>Join a team</h3>
+        <form id="joinForm">
+            <label for="joinCode">Team code</label>
+            <input id="joinCode" maxlength="6" required>
+            <button type="submit" class="small-button">Join</button>
+        </form>
+
+        <h3>Create a team</h3>
+        <form id="createForm">
+            <label for="teamNameInput">Team name</label>
+            <input id="teamNameInput" maxlength="100" required>
+            <button type="submit" class="small-button">Create</button>
+        </form>
+    </section>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="search.html">Search</a>
+        <a href="food_tracker.html">Food</a>
+        <a href="leaderboard.html">Ranks</a>
+        <a href="profile.html">Profile</a>
+    </nav>
+
+<script src="js/house_team.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,179 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #333333;
+    margin: 0;
+    padding: 35px 25px 90px;
+    max-width: 500px;
+    min-height: 100vh;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+h2 {
+    font-size: 24px;
+    margin-bottom: 35px;
+}
+
+h1 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+p {
+    color: #777777;
+    font-size: 15px;
+}
+
+h3 {
+    font-size: 19px;
+}
+
+body > h3:first-of-type {
+    background-color: #f5f5f5;
+    padding: 25px 20px;
+    border: 1px solid #dddddd;
+    border-radius: 10px;
+    margin-top: 35px;
+    margin-bottom: 30px;
+}
+
+body > button {
+    width: 100%;
+    background-color: #333333;
+    color: white;
+    border: none;
+    padding: 18px;
+    border-radius: 9px;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: left;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+body > div {
+    background-color: #f7f7f7;
+    border: 1px solid #dddddd;
+    border-radius: 10px;
+    padding: 16px 18px;
+    margin-bottom: 18px;
+    min-height: 100px;
+}
+
+body > div h3 {
+    margin: 0 0 8px;
+}
+
+body > div p {
+    margin: 0 0 12px;
+}
+
+body > div button {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    padding: 5px 12px 5px 0;
+}
+
+nav {
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 500px;
+    background: white;
+    border-top: 1px solid #dddddd;
+    padding: 20px 10px;
+    display: flex;
+    justify-content: space-around;
+}
+
+nav a {
+    color: #888888;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+nav a:nth-child(3) {
+    color: #333333;
+    font-weight: bold;
+}
+
+
+/* Add Food Item Form */
+
+form {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+form > label {
+    font-size: 15px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+form > input,
+form > select {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    background-color: #f7f7f7;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+}
+
+form > input:focus,
+form > select:focus {
+    outline: 2px solid #555555;
+}
+
+.reminder {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 15px 0;
+    font-weight: normal;
+}
+
+.reminder input {
+    width: 18px;
+    height: 18px;
+}
+
+form > button {
+    width: 100%;
+    padding: 16px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+form > button[type="submit"] {
+    background-color: #333333;
+    color: white;
+    border: none;
+    font-weight: bold;
+}
+
+form > button[type="button"] {
+    background-color: #f7f7f7;
+    color: #333333;
+    border: 1px solid #dddddd;
+}
+
+#savedFoodList:empty {
+    display: none;
+}
+

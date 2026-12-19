@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoMate - Your Bin Result</title>
+  <link rel="stylesheet" href="css/bin.css">
+<script src="js/api.js"></script>
+</head>
+<body class="search-screen result-screen">
+  <header class="eco-logo">EcoMate</header>
+  <main>
+    <h1>Your bin result</h1>
+    <p class="intro">Based on general recycling guidance. Check your local council's rules.</p>
+    <section id="binResult" aria-live="polite">
+      <article class="result-card">
+        <div class="result-card-top">
+          <div class="bin-icon" aria-hidden="true">♻</div>
+          <div>
+            <div class="result-category" id="binCategory">SEARCH RESULT</div>
+            <h2 id="resultItem">Item</h2>
+          </div>
+        </div>
+        <p class="result-instruction" id="binInstruction"></p>
+      </article>
+      <section class="result-description">
+        <h2>Why this bin?</h2>
+        <p id="binReason"></p>
+      </section>
+      <section class="tip-panel">
+        <h2>Quick tip</h2>
+        <p id="binTip"></p>
+      </section>
+    </section>
+    <a class="secondary-action" href="search.html">Search another item</a>
+    <button type="button" id="suggestItemBtn" class="suggest-link" aria-controls="suggestItemForm" aria-expanded="false">Item not listed? Suggest an item</button>
+    <form id="suggestItemForm" class="suggest-form" hidden>
+      <label for="suggestName">Suggested item</label>
+      <input id="suggestName" name="name" type="text" maxlength="100" required placeholder="Name of item">
+      <button type="submit" class="primary-action">Save suggestion</button>
+      <p id="suggestFeedback" role="status"></p>
+    </form>
+  </main>
+  
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="search.html" aria-current="page">Search</a>
+        <a href="food_tracker.html">Food</a>
+        <a href="leaderboard.html">Ranks</a>
+        <a href="profile.html">Profile</a>
+    </nav>
+  <script src="js/bin-search.js"></script>
+</body>
+</html>

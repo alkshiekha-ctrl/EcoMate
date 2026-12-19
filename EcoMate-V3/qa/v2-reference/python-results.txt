@@ -1,0 +1,15 @@
+test_home_and_assets (test_flask.FlaskTests.test_home_and_assets) ... skipped 'Flask is not installed; install requirements.txt'
+test_invalid_suggestions (test_flask.FlaskTests.test_invalid_suggestions) ... skipped 'Flask is not installed; install requirements.txt'
+test_private_files (test_flask.FlaskTests.test_private_files) ... skipped 'Flask is not installed; install requirements.txt'
+test_root (test_flask.FlaskTests.test_root) ... skipped 'Flask is not installed; install requirements.txt'
+test_signup (test_flask.FlaskTests.test_signup) ... skipped 'Flask is not installed; install requirements.txt'
+test_suggestion_success (test_flask.FlaskTests.test_suggestion_success) ... skipped 'Flask is not installed; install requirements.txt'
+test_duplicate_user_rejected (test_storage.StorageTests.test_duplicate_user_rejected) ... ok
+test_existing_user_schema_preserved (test_storage.StorageTests.test_existing_user_schema_preserved) ... ok
+test_parameterized_sql (test_storage.StorageTests.test_parameterized_sql) ... ok
+test_suggestion_persists (test_storage.StorageTests.test_suggestion_persists) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.021s
+
+OK (skipped=6)

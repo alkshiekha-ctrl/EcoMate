@@ -1,0 +1,4 @@
+Python syntax: 10 passed
+JavaScript syntax: 9 passed
+Runtime tests: not executed (Flask/MySQL dependencies unavailable).
+Live MySQL, external API, camera and responsive browser tests: not executed.

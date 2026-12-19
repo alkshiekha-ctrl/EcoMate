@@ -1,0 +1,53 @@
+PASS popular search Plastic bottle
+PASS popular search Food scraps
+PASS popular search Cardboard
+PASS popular search Glass jar
+PASS typed search trims and navigates
+PASS whitespace search rejected
+PASS five result fields Plastic bottle
+PASS five result fields Food scraps
+PASS five result fields Cardboard
+PASS five result fields Glass jar
+PASS five result fields Pizza box
+PASS five result fields Banana peel
+PASS case and spaces normalized
+PASS unknown item not guessed
+PASS missing item handled
+PASS overlong URL item rejected
+PASS 100-character unknown item fits result card
+PASS item rendered as literal text
+PASS suggestion hidden initially
+PASS suggestion opens and focuses
+PASS blank suggestion rejected
+PASS suggestion request and persisted fixture
+PASS failed suggestion retains input
+PASS suggestion closes
+PASS no horizontal overflow search.html 320x710
+PASS no horizontal overflow bin_result.html 320x710
+PASS no horizontal overflow dashboard/index.html 320x710
+PASS no horizontal overflow search.html 370x805
+PASS no horizontal overflow bin_result.html 370x805
+PASS no horizontal overflow dashboard/index.html 370x805
+PASS no horizontal overflow search.html 390x844
+PASS no horizontal overflow bin_result.html 390x844
+PASS no horizontal overflow dashboard/index.html 390x844
+PASS no horizontal overflow search.html 768x960
+PASS no horizontal overflow bin_result.html 768x960
+PASS no horizontal overflow dashboard/index.html 768x960
+PASS no horizontal overflow search.html 1440x900
+PASS no horizontal overflow bin_result.html 1440x900
+PASS no horizontal overflow dashboard/index.html 1440x900
+PASS correct navigation state
+PASS dashboard search connected
+PASS missing dashboard feature stays truthful
+PASS food malformed storage protected not-json
+PASS food malformed storage protected {}
+PASS food malformed storage protected null
+PASS food list and expiry count fixture
+PASS mark used fixture
+PASS food edit fixture fills form
+PASS invalid edit cannot append
+PASS food edit saves same record
+PASS food add fixture
+PASS no uncaught JavaScript errors
+52 browser assertions passed

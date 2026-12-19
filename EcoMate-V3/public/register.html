@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EcoMate - Sign Up</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 400px; margin: 40px auto; padding: 0 20px; }
+    .title { text-align: center; }
+    input, button { display: block; width: 100%; padding: 10px; margin: 6px 0 16px; box-sizing: border-box; }
+    #message { color: #c62828; }
+    footer { margin-top: 60px; text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="title">
+    <h1>EcoMate</h1>
+    <p>Small habits. Big impact.</p>
+  </div>
+
+  <h2>Sign up</h2>
+  <p>It only takes a minute to get started.</p>
+
+  <form id="register-form">
+    <label for="email">Email</label>
+    <input id="email" type="email" required>
+
+    <label for="password">Password</label>
+    <input id="password" type="password" minlength="8" required>
+
+    <p id="message" role="alert"></p>
+    <button type="submit">Create Account</button>
+  </form>
+
+  <p>Got an account? <a href="login.html">Sign in</a></p>
+
+  <footer>Every item you recycle makes a difference.</footer>
+
+  <script src="js/register.js"></script>
+</body>
+</html>

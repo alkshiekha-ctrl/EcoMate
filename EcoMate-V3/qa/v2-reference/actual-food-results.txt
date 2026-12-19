@@ -1,0 +1,37 @@
+PASS DOM selection: list and count
+PASS DOM selection: actual form and five fields
+PASS form submission and saveFoods: all five original fields
+PASS getFoods and list rendering: stored record
+PASS expiry count: today included
+PASS edit initialization: all fields and labels
+PASS edit submission updates same record
+PASS cancel leaves saved food unchanged
+PASS mark used removes active item and stores history
+PASS expiry count updated after mark used
+PASS expiry boundaries: 0 through 3 days only
+PASS home empty: no fake spinach reminder
+PASS actual add food to home: Fish curry reminder
+PASS actual edit changes home reminder
+PASS actual mark used clears home reminder
+PASS three actual submissions saved all records
+PASS three actual submissions display all three Home cards
+PASS three actual submissions show scroll instruction and overflow
+PASS third actual item reachable by scrolling
+PASS home picks earliest eligible date
+PASS home respects reminder checkbox
+PASS home shows every eligible reminder in expiry order
+PASS all reminder headings have unique IDs and linked cards
+PASS home list scrolls without horizontal overflow at 320px
+PASS home list scrolls without horizontal overflow at 370px
+PASS home list scrolls without horizontal overflow at 768px
+PASS home list scrolls without horizontal overflow at 1440px
+PASS last reminder reachable by scrolling
+PASS focus refresh preserves scroll and does not duplicate cards
+PASS last reminder Check item opens existing food tracker
+PASS single reminder does not require scrolling
+PASS home excludes disabled, expired and distant dates
+PASS home renders food name as literal text
+PASS home long food name wraps
+PASS home malformed data handled
+PASS no uncaught JS errors
+36 actual-food-page assertions passed (embedded HTML, captured navigation, storage fixture).

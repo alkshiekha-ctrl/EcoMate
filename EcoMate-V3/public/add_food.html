@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoMate - Add Food Item</title>
+    <link rel="stylesheet" href="css/food.css">
+<script src="js/api.js"></script>
+</head>
+<body>
+
+    <h2>EcoMate</h2>
+
+    <h1>Add food item</h1>
+    <p>Keep track of what you have at home.</p>
+
+    <!-- Code for the barcode scanner - Nathan -->
+    <section>
+        <label for="barcode">Barcode number (optional)</label>
+        <input type="text" id="barcode" inputmode="numeric" maxlength="14" placeholder="e.g. 32675892765783">
+        <button type="button" id="lookup">Look up product</button>
+        <p id="scan-message" role="status"></p>
+        <p>Product data from Open Food Facts</p>
+    </section>
+
+
+
+    <form id="foodForm">
+
+        <label for="foodName">Food name</label>
+        <input type="text" id="foodName" placeholder="e.g. Milk" required>
+
+        <label for="category">Category</label>
+        <select id="category" required>
+            <option value="">Select category</option>
+            <option>Fruit & Vegetables</option>
+            <option>Dairy</option>
+            <option>Meat & Fish</option>
+            <option>Bakery</option>
+            <option>Other</option>
+        </select>
+
+        <label for="quantity">Quantity</label>
+        <input type="number" id="quantity" min="1" value="1" required>
+
+        <label for="expiryDate">Expiry date</label>
+        <input type="date" id="expiryDate" required>
+
+        <label for="expiryType">Date type</label><select id="expiryType"><option value="use_by">Use by</option><option value="best_before">Best before</option></select><label class="reminder">
+            <input type="checkbox" id="reminder" checked>
+            Remind me before it expires
+        </label>
+
+        <button type="submit">Save food item</button>
+        <button type="button" onclick="window.location.href='food_tracker.html'">
+            Cancel
+        </button>
+
+    </form>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="search.html">Search</a>
+        <a href="food_tracker.html">Food</a>
+        <a href="leaderboard.html">Ranks</a>
+        <a href="profile.html">Profile</a>
+    </nav>
+
+<script src="js/food.js"></script>
+<script src="js/scan.js"></script>
+
+</body>
+</html>

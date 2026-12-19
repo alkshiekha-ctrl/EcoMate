@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoMate - Recipe Ideas</title>
+    <link rel="stylesheet" href="css/food.css">
+    <style>
+        #recipeBox { white-space: pre-wrap; line-height: 1.5; }
+        .soon { color: #c62828; font-weight: bold; }
+    </style>
+<script src="js/api.js"></script>
+</head>
+<body>
+
+    <h2>EcoMate</h2>
+
+    <h1>Recipe ideas</h1>
+    <p>We'll make a recipe using only the food in your tracker that expires in the next 48 hours.</p>
+
+    <h3 id="expiringCount">0 items expiring within 48 hours</h3>
+
+    <button id="getRecipe">Get recipe from expiring food</button>
+    <p id="recipeMessage" role="status"></p>
+
+    <div id="recipeBox" hidden></div>
+
+    <h3>Expiring within 48 hours</h3>
+    <div id="expiringList"></div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="search.html">Search</a>
+        <a href="food_tracker.html">Food</a>
+        <a href="leaderboard.html">Ranks</a>
+        <a href="profile.html">Profile</a>
+    </nav>
+
+<script src="js/recipes.js"></script>
+
+</body>
+</html>
